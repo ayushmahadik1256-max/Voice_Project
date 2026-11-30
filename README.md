@@ -18,7 +18,7 @@ The app can run on **mock data** in `localStorage` (`VITE_DATA_MODE=mock`, the `
 
 1. `.env` is already created and gitignored. Paste your Neon **pooled** connection string into `DATABASE_URL`.
 2. Run `npm run db:setup`. This generates the Prisma client, applies the checked-in `init` migration, and seeds 10 wards, 6 departments, 30 complaints and the ticket counter.
-3. Start both processes with `npm run dev`.
+3. Start both processes with `npm run dev`. The API also applies the migration and seeds automatically on first start if the tables are missing, so this is enough locally. In production, set `NODE_ENV=production` and run `npm run db:setup` as an explicit deploy step.
 
 - Web: http://localhost:5173
 - API: http://localhost:4000/api/health

@@ -4,6 +4,7 @@ import { complaints } from './routes/complaints'
 import { voice } from './routes/voice'
 import { reference } from './routes/reference'
 import { stats } from './routes/stats'
+import { bootstrapDatabase } from './lib/bootstrap'
 
 export function createApp() {
   const app = express()
@@ -11,6 +12,13 @@ export function createApp() {
   app.use(express.json({ limit: '1mb' }))
 
   app.get('/api/health', (_req, res) => res.json({ ok: true, service: 'shikayat-suno' }))
+
+  // Self-heal a fresh Neon database on the first data request. The promise is
+  // cached, so this only runs once per process.
+  app.use(async (_req, _res, next) => {
+    try { await bootstrapDatabase(); next() } catch (error) { next(error) }
+  })
+
   app.use('/api/complaints', complaints)
   app.use('/api/voice', voice)
   app.use('/api/reference', reference)
