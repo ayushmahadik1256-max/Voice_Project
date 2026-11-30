@@ -12,19 +12,18 @@ npm run dev
 - Web: http://localhost:5173
 - API: http://localhost:4000/api/health
 
-The app defaults to **mock data** stored in `localStorage`, so every page works without a database.
+The app can run on **mock data** in `localStorage` (`VITE_DATA_MODE=mock`, the `.env.example` default) or against the Express + Neon API (`VITE_DATA_MODE=live`, set in this workspace's `.env`).
 
 ## Connect Neon PostgreSQL
 
-```bash
-cp .env.example .env
-# set DATABASE_URL to your Neon pooled connection string
-npm run prisma:generate
-npm run prisma:migrate -- --name init
-npm run db:seed
-```
+1. `.env` is already created and gitignored. Paste your Neon **pooled** connection string into `DATABASE_URL`.
+2. Run `npm run db:setup`. This generates the Prisma client, applies the checked-in `init` migration, and seeds 10 wards, 6 departments, 30 complaints and the ticket counter.
+3. Start both processes with `npm run dev`.
 
-Then set `VITE_DATA_MODE=live` in `.env` and restart `npm run dev`. Vite proxies `/api` to the Express server.
+- Web: http://localhost:5173
+- API: http://localhost:4000/api/health
+
+The frontend is in `live` mode via `VITE_DATA_MODE=live` in `.env`. Set it to `mock` if you want to work without a database. Vite proxies `/api` to the Express server.
 
 ```bash
 npm run typecheck      # TypeScript check (web + API)
@@ -62,13 +61,11 @@ npm run escalate       # run the overdue-escalation job once
 
 Overdue escalation runs every 5 minutes in-process and is also available as a one-shot script (`npm run escalate`) for a cron job.
 
-## Character and 3D assets
+## Character and story assets
 
-No image-generation credentials were available, and the uploaded Aarav image was not present in the workspace. `src/components/Aarav.tsx` is a detailed vector stand-in drawn to the brief, in five poses (`jump`, `point`, `speak`, `ticket`, `celebrate`) with parallax, float and soft contact shadow.
+Five transparent Aarav PNGs live in `public/aarav/` and are rendered by `src/components/Aarav.tsx` in the `jump`, `point`, `speak`, `ticket` and `celebrate` poses. Real street-light and dustbin photographs behind the pointing pose live in `public/story/`, with source credits in `public/story/README.md`. Drop-in guidance is in `public/aarav/README.md`. The R3F scene is lazy-loaded, reduces particle counts on small screens and respects `prefers-reduced-motion`.
 
-Drop-in slots are documented in `public/aarav/README.md` and `public/models/README.md`. The R3F scene is lazy-loaded, reduces particle counts on small screens and respects `prefers-reduced-motion`.
-
-The product uses a warm ember theme: deep orange shell, cream canvas, amber accents. Typography uses Google Fonts: **Space Grotesk** for display headings, **DM Sans** for UI/body, and **Noto Sans Devanagari** for Hindi and Marathi, with Material Symbols available through the same font link in `index.html`.
+The product uses a warm ember theme: deep orange shell, cream canvas, amber accents. Typography uses Google Fonts: **Outfit** for display headings, **Plus Jakarta Sans** for UI/body, and **Noto Sans Devanagari** for Hindi and Marathi, with Material Symbols available through the same font link in `index.html`.
 
 ## Motion and accessibility
 

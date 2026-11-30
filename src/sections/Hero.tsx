@@ -1,20 +1,15 @@
 import { motion } from 'framer-motion'
 import { ArrowDown, Mic2, Play, Sparkles } from 'lucide-react'
 import Aarav from '../components/Aarav'
-import LazyScene3D from '../components/LazyScene3D'
 import MagneticButton from '../components/MagneticButton'
-import VoiceOrb from '../components/VoiceOrb'
-import { useNavigate } from 'react-router-dom'
 import { useLang } from '../lib/i18n'
 import { scrollToId, usePrefersReducedMotion } from '../lib/motion'
-import type { SceneVariant } from '../components/Scene3D'
 
 const words = ['hero.title1', 'hero.title2']
 
-export default function Hero({ scene }: { scene: (v: SceneVariant) => React.ReactNode }) {
+export default function Hero() {
   const { t } = useLang()
   const reduced = usePrefersReducedMotion()
-  const navigate = useNavigate()
 
   return (
     <section id="hero" className="relative min-h-[100svh] overflow-hidden bg-gradient-to-br from-orange-bright via-orange to-orange-mid pt-[72px]">
@@ -57,13 +52,8 @@ export default function Hero({ scene }: { scene: (v: SceneVariant) => React.Reac
           </motion.div>
         </div>
 
-        <motion.div initial={{ opacity: 0, scale: 0.94 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.9, delay: 0.2, ease: [0.22, 1, 0.36, 1] }} className="relative h-[52vh] min-h-[380px] sm:h-[62vh] lg:h-[78vh]">
-          <div className="absolute inset-0 rounded-full bg-gradient-to-b from-orange-haze/40 to-transparent blur-3xl" />
-          <div className="absolute inset-[-10%]">{scene('hero')}</div>
-          <div className="absolute bottom-0 left-1/2 h-[88%] w-[62%] -translate-x-1/2 sm:w-[52%]"><Aarav pose="jump" /></div>
-          <div className="absolute left-0 top-[18%] hidden rounded-2xl border border-[#FFF0E2]/60 bg-[#FFF0E2]/80 px-4 py-3 text-xs font-bold text-[#5A2200] shadow-soft backdrop-blur-md sm:block">🗣️ हिंदी · मराठी · Hinglish</div>
-          <div className="absolute bottom-[18%] right-0 hidden rounded-2xl border border-[#FFF0E2]/60 bg-[#FFF0E2]/80 px-4 py-3 text-xs font-bold text-[#5A2200] shadow-soft backdrop-blur-md sm:block">📍 Ward 04 · Bandra East</div>
-          <div className="absolute bottom-1 left-1/2 -translate-x-1/2" onClick={() => navigate('/report')}><VoiceOrb listening={false} onClick={() => navigate('/report')} size="sm" /></div>
+        <motion.div initial={{ opacity: 0, scale: 0.94 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 0.9, delay: 0.2, ease: [0.22, 1, 0.36, 1] }} className="relative h-[58vh] min-h-[420px] sm:h-[70vh] lg:h-[86vh]">
+          <div className="absolute bottom-0 left-1/2 h-full w-[82%] -translate-x-1/2 sm:w-[72%]"><Aarav pose="jump" /></div>
         </motion.div>
       </div>
     </section>

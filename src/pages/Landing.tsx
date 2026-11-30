@@ -6,14 +6,13 @@ import OfficerAction from '../sections/OfficerAction'
 import RepairedStreet from '../sections/RepairedStreet'
 import Counters from '../sections/Counters'
 import FinalCTA from '../sections/FinalCTA'
-import VisibleScene3D from '../components/VisibleScene3D'
-import type { SceneVariant } from '../components/Scene3D'
+import { useSmoothScroll } from '../lib/motion'
 
 export default function Landing() {
-  const scene = (variant: SceneVariant) => <VisibleScene3D variant={variant} />
+  useSmoothScroll()
   return (
     <>
-      <Hero scene={scene} />
+      <Hero />
       <Problem />
       <Speak />
       <TicketSection />

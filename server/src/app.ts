@@ -20,9 +20,9 @@ export function createApp() {
   app.use((err: unknown, _req: express.Request, res: express.Response, _next: express.NextFunction) => {
     console.error(err)
     const message = err instanceof Error ? err.message : 'Unexpected error'
-    const missingDb = /generated|@prisma\/client|PrismaClient/i.test(message)
+    const missingDb = /generated|@prisma\/client|PrismaClient|DATABASE_URL|Environment variable not found/i.test(message)
     res.status(missingDb ? 503 : 500).json({
-      error: missingDb ? 'Database client is not generated. Run: npm run prisma:generate && npm run prisma:migrate' : message,
+      error: missingDb ? 'Database is not ready. Add DATABASE_URL to .env, then run: npm run db:setup' : message,
     })
   })
   return app

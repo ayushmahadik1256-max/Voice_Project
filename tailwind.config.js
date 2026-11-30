@@ -24,9 +24,9 @@ export default {
         teal: '#0F9A86',
       },
       fontFamily: {
-        sans: ['DM Sans', 'Noto Sans Devanagari', 'system-ui', 'sans-serif'],
-        display: ['Space Grotesk', 'Noto Sans Devanagari', 'sans-serif'],
-        dev: ['Noto Sans Devanagari', 'DM Sans', 'sans-serif'],
+        sans: ['Plus Jakarta Sans', 'Noto Sans Devanagari', 'system-ui', 'sans-serif'],
+        display: ['Outfit', 'Noto Sans Devanagari', 'sans-serif'],
+        dev: ['Noto Sans Devanagari', 'Plus Jakarta Sans', 'sans-serif'],
       },
       borderRadius: { '4xl': '2rem' },
       boxShadow: {

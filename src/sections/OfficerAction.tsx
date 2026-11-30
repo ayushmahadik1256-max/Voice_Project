@@ -29,10 +29,11 @@ export default function OfficerAction() {
   }, [reduced])
 
   return (
-    <section ref={section} id="officer" className="relative flex min-h-[100svh] flex-col justify-center overflow-hidden bg-orange-deep py-20 text-[#FFF0E2]">
-      <div className="pointer-events-none absolute -left-40 bottom-[-20%] h-96 w-96 rounded-full bg-orange-light/20 blob" />
+    <section ref={section} id="officer" className="relative flex min-h-[100svh] flex-col justify-center overflow-hidden bg-gradient-to-br from-orange-dark via-orange to-orange-light py-20 text-[#FFF0E2]">
+      <div className="pointer-events-none absolute -left-32 top-[-30%] h-[600px] w-[600px] rounded-full bg-orange-haze/15 blob" />
+      <div className="pointer-events-none absolute -right-20 bottom-[-40%] h-[500px] w-[500px] rounded-full bg-orange-deep/20 blob" />
       <div className="container-x">
-        <Reveal><span className="eyebrow !bg-[#FFF0E2]/10 !text-orange-light">04 · Officer action</span></Reveal>
+        <Reveal><span className="eyebrow !bg-[#FFF0E2]/20 !text-[#FFF0E2]">04 · Officer action</span></Reveal>
         <Reveal delay={0.06}><h2 className="h2 story-light mt-6 max-w-3xl">The ticket doesn't stop at a inbox.</h2></Reveal>
         <Reveal delay={0.1}><p className="muted story-light-soft mt-4 max-w-2xl">A single timeline that residents and officers both see. Deadlines are visible. Escalation is automatic.</p></Reveal>
       </div>
@@ -40,13 +41,13 @@ export default function OfficerAction() {
       <div className="mt-12 overflow-x-auto px-5 pb-4 sm:px-8 md:overflow-visible md:px-0">
         <div className="tl-track mx-auto flex w-max max-w-none gap-5 px-5 md:gap-7 md:px-[max(2rem,calc((100vw-80rem)/2))]">
           {steps.map((s, i) => (
-            <article key={s.title} className="relative w-[78vw] max-w-[340px] shrink-0 rounded-4xl border border-[#FFF0E2]/15 bg-[#FFF0E2]/[.08] p-7 backdrop-blur-lg md:w-[340px]">
+            <article key={s.title} className="relative w-[78vw] max-w-[340px] shrink-0 rounded-4xl border border-[#FFF0E2]/30 bg-[#FFF0E2]/[.14] p-7 shadow-soft backdrop-blur-lg md:w-[340px]">
               <div className="flex items-center justify-between">
                 <span className={`grid h-12 w-12 place-items-center rounded-2xl bg-[#FFF0E2]/10 ${s.color}`}><s.icon className="h-6 w-6" /></span>
                 <span className="font-mono text-xs text-[#FFF0E2]/40">0{i + 1}</span>
               </div>
               <h3 className="mt-6 font-display text-2xl font-bold story-light">{s.title}</h3>
-              <p className="mt-3 text-sm leading-7 text-[#FFF0E2]/65">{s.body}</p>
+              <p className="mt-3 text-sm leading-7 text-[#FFF0E2]/80">{s.body}</p>
               <span className="mt-6 inline-flex rounded-full bg-[#FFF0E2]/10 px-3 py-1.5 text-[11px] font-bold text-[#FFF0E2]/75">{s.time}</span>
             </article>
           ))}

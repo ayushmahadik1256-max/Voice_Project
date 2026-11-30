@@ -28,9 +28,9 @@ export default function TicketSection() {
           <Reveal delay={0.22} className="mt-8"><MagneticButton to="/track">Track a ticket <ArrowRight className="h-4 w-4" /></MagneticButton></Reveal>
         </div>
 
-        <div className="relative h-[52vh] min-h-[400px] lg:h-[72vh]">
+        <div className="relative h-[56vh] min-h-[430px] lg:h-[76vh]">
           <div className="absolute inset-0"><VisibleScene3D variant="ticket" /></div>
-          <div className="absolute bottom-0 left-1/2 h-[78%] w-[48%] -translate-x-1/2"><Aarav pose="ticket" /></div>
+          <div className="absolute bottom-0 left-1/2 h-[88%] w-[60%] -translate-x-1/2"><Aarav pose="ticket" /></div>
           <motion.div
             className="absolute left-1/2 top-[16%] z-10 w-[min(84%,340px)] [perspective:1200px]"
             initial={reduced ? false : { opacity: 0, x: -140, rotate: -8 }}

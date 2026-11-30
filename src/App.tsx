@@ -30,8 +30,13 @@ export default function App() {
 
   useEffect(() => {
     window.scrollTo(0, 0)
+    let active = true
     const id = window.setTimeout(() => ScrollTrigger.refresh(), 120)
-    return () => window.clearTimeout(id)
+    document.fonts?.ready.then(() => { if (active) ScrollTrigger.refresh() })
+    return () => {
+      active = false
+      window.clearTimeout(id)
+    }
   }, [location.pathname])
 
   useEffect(() => {

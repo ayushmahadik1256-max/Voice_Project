@@ -7,7 +7,7 @@ const dict: Record<Lang, Record<string, string>> = {
     'nav.home': 'Home', 'nav.report': 'Report', 'nav.track': 'Track', 'nav.complaints': 'My complaints',
     'nav.how': 'How it works', 'nav.about': 'About', 'nav.dashboard': ' dashboards',
     'nav.public': 'Ward dashboard', 'nav.officer': 'Officer', 'nav.admin': 'Admin', 'nav.reportCta': 'Report a complaint',
-    'hero.kicker': 'Voice-first civic complaints', 'hero.title1': 'Bolo.', 'hero.title2': 'Shikayat Suno.',
+    'hero.kicker': 'Voice-first civic complaints', 'hero.title1': 'Speak up.', 'hero.title2': 'We listen.',
     'hero.sub': 'Speak in Hindi, Marathi or Hinglish. We hear the problem, find the ward, route it to the right department — and stay on it until it is fixed.',
     'hero.tap': 'Tap and speak', 'hero.scroll': 'Scroll to see it work', 'hero.demo': 'Watch a demo',
     'common.language': 'Language', 'common.search': 'Search', 'common.loading': 'Loading…', 'common.back': 'Back',

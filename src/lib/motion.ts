@@ -24,7 +24,7 @@ export function useSmoothScroll() {
   const reduced = usePrefersReducedMotion()
   useEffect(() => {
     if (reduced) return
-    lenis = new Lenis({ duration: 1.05, smoothWheel: true, touchMultiplier: 1.4 })
+    lenis = new Lenis({ duration: 1.05, smoothWheel: true, touchMultiplier: 1.4, autoRaf: false })
     lenis.on('scroll', ScrollTrigger.update)
     const tick = (time: number) => lenis?.raf(time * 1000)
     gsap.ticker.add(tick)

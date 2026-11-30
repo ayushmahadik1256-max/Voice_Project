@@ -17,12 +17,12 @@ body {
   margin: 0;
   background: var(--ember);
   color: var(--ink);
-  font-family: 'DM Sans', 'Noto Sans Devanagari', system-ui, sans-serif;
+  font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', system-ui, sans-serif;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
 }
 [data-lang='hi'], [data-lang='mr'] {
-  body, .font-sans, .font-display { font-family: 'Noto Sans Devanagari', 'DM Sans', sans-serif; }
+  body, .font-sans, .font-display { font-family: 'Noto Sans Devanagari', 'Plus Jakarta Sans', sans-serif; }
 }
 
 ::selection { background: #FFB020; color: var(--ember); }
@@ -47,8 +47,8 @@ button { touch-action: manipulation; }
   .field { @apply w-full rounded-2xl border border-ink/10 bg-white px-4 py-3 text-base outline-none transition focus:border-orange focus:ring-4 focus:ring-orange/10; }
   .label { @apply mb-2 block text-xs font-bold uppercase tracking-widest text-ink/50; }
   .section { @apply relative py-24 sm:py-32; }
-  .display { font-family: 'Space Grotesk', 'Noto Sans Devanagari', sans-serif; @apply text-5xl font-bold leading-[1.02] tracking-[-.05em] sm:text-7xl lg:text-8xl; }
-  .h2 { font-family: 'Space Grotesk', 'Noto Sans Devanagari', sans-serif; @apply text-3xl font-bold leading-tight tracking-tight sm:text-5xl; }
+  .display { font-family: 'Outfit', 'Noto Sans Devanagari', sans-serif; @apply text-5xl font-bold leading-[1.02] tracking-[-.05em] sm:text-7xl lg:text-8xl; }
+  .h2 { font-family: 'Outfit', 'Noto Sans Devanagari', sans-serif; @apply text-3xl font-bold leading-tight tracking-tight sm:text-5xl; }
   .muted { @apply text-base leading-relaxed text-ink/60 sm:text-lg; }
 }
 
@@ -56,7 +56,7 @@ button { touch-action: manipulation; }
 @layer components {
   .ui-panel { @apply rounded-xl border border-line bg-white shadow-[0_1px_2px_rgba(90,34,0,.05)]; }
   .ui-panel-head { @apply flex flex-wrap items-center justify-between gap-3 border-b border-line px-5 py-4; }
-  .ui-panel-title { font-family: 'Space Grotesk', 'Noto Sans Devanagari', sans-serif; @apply text-sm font-bold tracking-tight text-ink; }
+  .ui-panel-title { font-family: 'Outfit', 'Noto Sans Devanagari', sans-serif; @apply text-sm font-bold tracking-tight text-ink; }
   .ui-btn { @apply inline-flex h-10 shrink-0 items-center justify-center gap-2 rounded-lg px-4 text-[13px] font-semibold outline-none transition-[transform,background-color,border-color,box-shadow,color] duration-150 ease-out active:scale-[.97] focus-visible:ring-4 focus-visible:ring-orange/20 disabled:cursor-not-allowed disabled:opacity-50; }
   .ui-btn-primary { @apply ui-btn bg-orange text-white shadow-[0_4px_12px_-4px_rgba(255,122,26,.6)] hover:bg-[#F26A0D]; }
   .ui-btn-secondary { @apply ui-btn border border-line bg-white text-ink hover:bg-canvas; }

@@ -4,6 +4,7 @@ import { db } from '../db'
 import { nextTicketId } from '../lib/id'
 import { departmentFor } from '../lib/routing'
 import { haversineMeters } from '../lib/geo'
+import { serializeComplaint, serializeComplaints } from '../lib/serialize'
 
 export const complaints = Router()
 
@@ -37,7 +38,7 @@ complaints.get('/', async (req, res, next) => {
     ]
     if (phone) where.user = { phone: { contains: phone.slice(-6) } }
     const rows = await db().complaint.findMany({ where, include, orderBy: { createdAt: 'desc' }, take: 200 })
-    res.json(rows)
+    res.json(serializeComplaints(rows))
   } catch (e) { next(e) }
 })
 
@@ -45,7 +46,7 @@ complaints.get('/:id', async (req, res, next) => {
   try {
     const row = await db().complaint.findUnique({ where: { id: req.params.id.toUpperCase() }, include })
     if (!row) return res.status(404).json({ error: 'Ticket not found' })
-    res.json(row)
+    res.json(serializeComplaint(row))
   } catch (e) { next(e) }
 })
 
@@ -64,13 +65,18 @@ complaints.post('/', async (req, res, next) => {
         n.latitude != null && n.longitude != null &&
         haversineMeters(body.latitude!, body.longitude!, n.latitude, n.longitude) <= 100,
       )
-      if (duplicate) return res.status(409).json({ duplicate: true, existing: duplicate })
+      if (duplicate) return res.json({ duplicate: true, existing: serializeComplaint(duplicate), complaint: null })
     }
 
-    const ward = body.wardId
+    let ward = body.wardId
       ? await db().ward.findUnique({ where: { id: body.wardId } })
-      : await db().ward.findFirst({ where: { name: { contains: body.location.split(',')[0].trim(), mode: 'insensitive' } } })
-    if (!ward) return res.status(400).json({ error: 'Could not resolve a ward from the location. Pass wardId.' })
+      : null
+    if (!ward) {
+      const wards = await db().ward.findMany({ orderBy: { number: 'asc' } })
+      const lower = body.location.toLowerCase()
+      ward = wards.find((w: any) => lower.includes(w.name.toLowerCase())) ?? wards[0] ?? null
+    }
+    if (!ward) return res.status(400).json({ error: 'No wards configured. Run npm run db:setup.' })
 
     const user = body.phone ? await db().user.findFirst({ where: { phone: { contains: body.phone.slice(-10) } } }) : null
     const urgentHours = body.urgency === 'HIGH' || body.urgency === 'EMERGENCY' ? 24 : 72
@@ -93,7 +99,7 @@ complaints.post('/', async (req, res, next) => {
       },
       include,
     })
-    res.status(201).json({ duplicate: false, existing: null, complaint: row })
+    res.status(201).json({ duplicate: false, existing: null, complaint: serializeComplaint(row) })
   } catch (e) {
     if (e instanceof z.ZodError) return res.status(400).json({ error: 'Invalid complaint', issues: e.issues })
     next(e)
@@ -115,7 +121,7 @@ complaints.post('/:id/updates', async (req, res, next) => {
       },
       include,
     })
-    res.json(row)
+    res.json(serializeComplaint(row))
   } catch (e) {
     if (e instanceof z.ZodError) return res.status(400).json({ error: 'Invalid update', issues: e.issues })
     next(e)
@@ -134,6 +140,6 @@ complaints.post('/:id/escalate', async (req, res, next) => {
       },
       include,
     })
-    res.json(row)
+    res.json(serializeComplaint(row))
   } catch (e) { next(e) }
 })

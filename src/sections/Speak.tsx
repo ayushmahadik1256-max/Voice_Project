@@ -8,9 +8,9 @@ import { useLang } from '../lib/i18n'
 import { usePrefersReducedMotion } from '../lib/motion'
 
 const lines = [
-  { text: 'Streetlight nahi jal raha… Main Road ke paas, Ward 4.', lang: 'HINGLISH' },
-  { text: 'दिवा काम करत नाही, सकाळपासून अंधार आहे.', lang: 'मराठी' },
-  { text: 'गड्ढा बहुत गहरा है, बस स्टॉप के पास.', lang: 'हिंदी' },
+  { text: 'The streetlight is not working near Main Road in Ward 4.', lang: 'ENGLISH' },
+  { text: 'There is a deep pothole right next to the bus stop.', lang: 'ENGLISH' },
+  { text: 'The garbage has not been collected for three days.', lang: 'ENGLISH' },
 ]
 
 export default function Speak() {
@@ -44,7 +44,7 @@ export default function Speak() {
         <div>
           <Reveal><span className="eyebrow">02 · One sentence is enough</span></Reveal>
           <Reveal delay={0.06}><h2 className="h2 story-ink mt-6">You speak. <span className="text-gradient">We understand.</span></h2></Reveal>
-          <Reveal delay={0.12}><p className="muted story-ink-soft mt-5 max-w-lg">Hindi, Marathi, Hinglish — the words you actually use at home. In a moment the system pulls out what, where and how urgent.</p></Reveal>
+          <Reveal delay={0.12}><p className="muted story-ink-soft mt-5 max-w-lg">Say it the way you would to a neighbour. In a moment the system pulls out what, where and how urgent.</p></Reveal>
 
           <Reveal delay={0.18}>
             <div className="mt-10 rounded-4xl border border-[#A84300]/15 bg-orange-wash/80 p-6 shadow-soft sm:p-8">
@@ -71,12 +71,12 @@ export default function Speak() {
           </Reveal>
         </div>
 
-        <div className="relative h-[46vh] min-h-[360px] lg:h-[68vh]">
+        <div className="relative h-[50vh] min-h-[400px] lg:h-[72vh]">
           <div className="absolute inset-0 grid place-items-center">
             {[0, 1, 2].map((i) => <span key={i} className="absolute h-52 w-52 animate-ring rounded-full border border-orange/25" style={{ animationDelay: `${i * 800}ms` }} />)}
           </div>
-          <div className="absolute bottom-0 left-1/2 h-[86%] w-[54%] -translate-x-1/2"><Aarav pose="speak" /></div>
-          <div className="absolute bottom-[8%] right-[6%] rounded-2xl bg-orange-haze/90 px-4 py-3 text-xs font-bold text-[#5A2200] shadow-soft">“Samajh gaya.” <span className="text-orange-dark">✓</span></div>
+          <div className="absolute bottom-0 left-1/2 h-[96%] w-[66%] -translate-x-1/2"><Aarav pose="speak" /></div>
+          <div className="absolute bottom-[8%] right-[6%] rounded-2xl bg-orange-haze/90 px-4 py-3 text-xs font-bold text-[#5A2200] shadow-soft">“Got it.” <span className="text-orange-dark">✓</span></div>
           <div className="absolute left-1/2 top-0 -translate-x-1/2 text-center text-[11px] font-bold uppercase tracking-[.2em] text-[#5A2200]/40">{t('hero.kicker')}</div>
         </div>
       </div>

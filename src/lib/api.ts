@@ -27,7 +27,7 @@ export const api = {
     LIVE ? req(`/api/complaints?phone=${encodeURIComponent(phone)}`) : mockApi.getByPhone(phone),
   parse: (text: string): Promise<ParsedVoice> =>
     LIVE ? req('/api/voice/parse', { method: 'POST', body: JSON.stringify({ text }) }) : mockApi.parse(text),
-  create: (input: { description: string; category: string; location: string; urgency: string; phone?: string }): Promise<CreateResult> =>
+  create: (input: { description: string; category: string; location: string; urgency: string; phone?: string; latitude?: number; longitude?: number; wardId?: string }): Promise<CreateResult> =>
     LIVE
       ? req('/api/complaints', { method: 'POST', body: JSON.stringify(input) })
       : mockApi.create(input as Parameters<typeof mockApi.create>[0]),
