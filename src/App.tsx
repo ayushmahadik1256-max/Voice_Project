@@ -26,7 +26,7 @@ function Loading() {
 export default function App() {
   const location = useLocation()
   const reduced = usePrefersReducedMotion()
-  const bare = location.pathname === '/story'
+  const bare = location.pathname === '/' || location.pathname === '/story'
 
   useEffect(() => {
     window.scrollTo(0, 0)
@@ -55,7 +55,8 @@ export default function App() {
       >
         <Suspense fallback={<Loading />}>
           <Routes location={location}>
-            <Route path="/" element={<Overview />} />
+            <Route path="/" element={<Landing />} />
+            <Route path="/overview" element={<Overview />} />
             <Route path="/report" element={<Report />} />
             <Route path="/confirmation/:id" element={<Confirmation />} />
             <Route path="/track" element={<Track />} />
@@ -75,7 +76,7 @@ export default function App() {
 
   if (bare) return (
     <div className="story-orange min-h-screen">
-      <Link to="/" className="fixed right-4 top-4 z-[80] inline-flex h-9 items-center gap-2 rounded-lg border border-[#FFF0E2]/30 bg-[#6E2600]/75 px-3 text-[12px] font-semibold text-[#FFF0E2] backdrop-blur-md transition-[transform,background-color] duration-150 ease-out active:scale-[.97] hover:bg-[#A84300]"><ArrowLeft className="h-4 w-4" /> Back to workspace</Link>
+      <Link to="/overview" className="fixed right-4 top-4 z-[80] inline-flex h-9 items-center gap-2 rounded-lg border border-[#FFF0E2]/30 bg-[#6E2600]/75 px-3 text-[12px] font-semibold text-[#FFF0E2] backdrop-blur-md transition-[transform,background-color] duration-150 ease-out active:scale-[.97] hover:bg-[#A84300]"><ArrowLeft className="h-4 w-4" /> Back to workspace</Link>
       {pages}
       <Footer />
     </div>

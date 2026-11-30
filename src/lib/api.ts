@@ -2,7 +2,7 @@ import type { Complaint, Department, ParsedVoice, Stats, Status, Ward } from '..
 import { mockApi } from './mockApi'
 
 const LIVE = import.meta.env.VITE_DATA_MODE === 'live'
-const BASE = import.meta.env.VITE_API_URL ?? 'http://localhost:4000'
+const BASE = import.meta.env.VITE_API_URL?.trim() || ''
 
 async function req<T>(path: string, init?: RequestInit): Promise<T> {
   const res = await fetch(`${BASE}${path}`, {

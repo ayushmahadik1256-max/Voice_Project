@@ -32,16 +32,41 @@ npm start              # API only, tsx runtime
 npm run escalate       # run the overdue-escalation job once
 ```
 
+## Deploy to Vercel
+
+This repo is configured as **one Vercel project**: Vite serves the frontend and `api/index.ts` runs the Express API as a serverless function.
+
+1. Push the repo and import it in Vercel. Framework preset: **Vite**; build command `npm run build`; output `dist`.
+2. Add Environment Variables in Vercel:
+   - `DATABASE_URL` — your Neon **pooled** connection string
+   - `VITE_DATA_MODE` = `live`
+   - `VITE_API_URL` — leave unset (the app uses same-origin `/api`)
+   - `CRON_SECRET` — any random string, only needed for the escalation endpoint
+3. Apply the schema once before the first deploy:
+
+   ```bash
+   DATABASE_URL="postgresql://…" npx prisma migrate deploy --schema server/prisma/schema.prisma
+   ```
+
+   `postinstall` generates the Prisma client automatically on Vercel.
+4. Deploy. `vercel.json` sends `/api/*` to the serverless function and falls back to `index.html` for client routes like `/`, `/overview` and `/report`.
+
+Overdue escalation does not use the local `setInterval` on Vercel. Call `GET /api/cron/escalate` with `Authorization: Bearer $CRON_SECRET`, or add a Vercel Cron entry if your plan supports it:
+
+```json
+"crons": [{ "path": "/api/cron/escalate", "schedule": "0 6 * * *" }]
+```
+
 ## What is included
 
 | Area | Pages / files |
 | --- | --- |
-| SaaS console | `src/components/shell/AppShell.tsx` — dark sidebar, topbar search (`/` shortcut), language toggle, mobile drawer. `/` opens the Overview dashboard. |
+| SaaS console | `src/components/shell/AppShell.tsx` — sidebar, topbar search (`/` shortcut), language toggle, mobile drawer. `/` opens the cinematic landing; `/overview` opens the console. |
 | Shared UI | `src/components/ui.tsx` — page headers, KPI cards, segmented filters, tables, status badges, meters, detail drawer. Tokens in `src/index.css` + `tailwind.config.js`. |
 | Resident flows | `/report`, `/confirmation/:id`, `/track`, `/complaints` — compact forms, filterable tables and ticket detail panels |
 | Operations | `/dashboard/officer`, `/dashboard/public`, `/admin` — queue with update panel, analytics charts, reference-data tables |
 | Editorial | `/how-it-works`, `/about` — documentation-style pages inside the console |
-| Original story | `/story` — the earlier cinematic landing (`src/sections/`, Aarav, R3F scene), kept intact and reachable from the sidebar |
+| Cinematic landing | `/` (also `/story`) — the cinematic landing (`src/sections/`, Aarav, R3F scene), reachable from the sidebar |
 | API | `server/src/` — Express routers, Prisma helper, routing/geo/ID/escalation logic |
 | Schema + seed | `server/prisma/schema.prisma`, `server/prisma/seed.ts` — 10 wards, 6 departments, 30 complaints |
 

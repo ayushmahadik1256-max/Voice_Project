@@ -10,7 +10,7 @@ export default function NotFound() {
         <p className="ui-num text-[64px] font-bold leading-none tracking-[-.06em] text-orange/20">404</p>
         <p className="mt-4 text-[13px] text-muted">Head back to the overview or file a new complaint.</p>
         <div className="mt-6 flex flex-wrap justify-center gap-2">
-          <Link to="/" className="ui-btn-primary">Go to overview <ArrowRight className="h-4 w-4" /></Link>
+          <Link to="/overview" className="ui-btn-primary">Go to overview <ArrowRight className="h-4 w-4" /></Link>
           <Link to="/report" className="ui-btn-secondary">New complaint</Link>
         </div>
       </div>

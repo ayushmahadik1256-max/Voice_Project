@@ -15,7 +15,7 @@ const groups: { title: string; items: Item[] }[] = [
   {
     title: 'Workspace',
     items: [
-      { to: '/', label: 'Overview', icon: LayoutDashboard },
+      { to: '/overview', label: 'Overview', icon: LayoutDashboard },
       { to: '/report', label: 'New complaint', icon: SquarePen },
       { to: '/track', label: 'Track a ticket', icon: ScanSearch },
       { to: '/complaints', label: 'All complaints', icon: ListFilter },
@@ -34,15 +34,15 @@ const groups: { title: string; items: Item[] }[] = [
     items: [
       { to: '/how-it-works', label: 'How it works', icon: BookOpen },
       { to: '/about', label: 'About', icon: Info },
-      { to: '/story', label: 'Original story', icon: PlayCircle },
+      { to: '/', label: 'Landing page', icon: PlayCircle },
     ],
   },
 ]
 
 const labels: Record<string, string> = {
-  '/': 'Overview', '/report': 'New complaint', '/track': 'Track a ticket', '/complaints': 'All complaints',
+  '/': 'Landing', '/overview': 'Overview', '/report': 'New complaint', '/track': 'Track a ticket', '/complaints': 'All complaints',
   '/dashboard/officer': 'Officer queue', '/dashboard/public': 'Ward analytics', '/admin': 'Administration',
-  '/how-it-works': 'How it works', '/about': 'About', '/story': 'Original story',
+  '/how-it-works': 'How it works', '/about': 'About', '/story': 'Landing',
 }
 
 function NavGroups({ onNavigate }: { onNavigate?: () => void }) {
@@ -82,7 +82,7 @@ function NavGroups({ onNavigate }: { onNavigate?: () => void }) {
 
 function Brand() {
   return (
-    <Link to="/" className="flex items-center gap-2.5 px-3" aria-label="Shikayat Suno overview">
+    <Link to="/overview" className="flex items-center gap-2.5 px-3" aria-label="Shikayat Suno overview">
       <span className="grid h-9 w-9 place-items-center rounded-lg bg-orange text-white shadow-[0_4px_12px_-4px_rgba(255,122,26,.7)]"><AudioLines className="h-[18px] w-[18px]" /></span>
       <span className="leading-tight">
         <span className="block text-[14px] font-bold tracking-tight text-white">Shikayat <span className="text-orange-light">Suno</span></span>

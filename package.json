@@ -8,6 +8,7 @@
     "dev:web": "vite",
     "dev:api": "tsx watch server/src/index.ts",
     "build": "tsc --noEmit && vite build",
+    "postinstall": "prisma generate --schema server/prisma/schema.prisma",
     "preview": "vite preview",
     "start": "tsx server/src/index.ts",
     "typecheck": "tsc --noEmit",
