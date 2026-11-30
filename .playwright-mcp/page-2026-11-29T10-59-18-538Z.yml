@@ -1,0 +1,337 @@
+- generic [active] [ref=e1]:
+  - region "Your privacy matters" [ref=e2]:
+    - generic [ref=e3]:
+      - tabpanel "Consent" [ref=e6]:
+        - generic [ref=e8]:
+          - heading "Your privacy matters" [level=2] [ref=e9]
+          - generic [ref=e10]:
+            - text: We use cookies to enhance your experience, analyse traffic, and serve personalised content. 'Accept all' to consent per our
+            - link "Cookie" [ref=e11] [cursor=pointer]:
+              - /url: https://www.envato.com/cookies/
+            - text: and
+            - link "Privacy" [ref=e12] [cursor=pointer]:
+              - /url: https://www.envato.com/privacy/
+            - text: policies.
+      - generic [ref=e16]:
+        - button "Reject all" [ref=e17] [cursor=pointer]
+        - button "Manage preferences" [ref=e18] [cursor=pointer]
+        - button "Accept all" [ref=e20] [cursor=pointer]
+  - banner [ref=e21]:
+    - link "Unlimited creative stock assets, all in one place. Subscribe to Envato. Let's go!" [ref=e23] [cursor=pointer]:
+      - /url: https://elements.envato.com/pricing?utm_source=mixkit&utm_medium=referral&utm_campaign=elements_mixkit_headerbar_14APR2025
+      - generic [ref=e24]:
+        - strong [ref=e25]: Unlimited creative stock assets, all in one place.
+        - text: Subscribe to Envato.
+        - generic [ref=e26]: Let's go!
+    - generic [ref=e27]:
+      - link "Mixkit - Free assets for your next video project" [ref=e28] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e35]:
+        - generic [ref=e36] [cursor=pointer]:
+          - generic [ref=e37]: Videos
+          - generic:
+            - generic: Videos
+            - generic: Music
+            - generic: Sound Effects
+            - generic: Templates
+            - generic: Icons
+        - generic [ref=e38]:
+          - searchbox "Enter Search Text" [ref=e39]
+          - button "Search" [ref=e40] [cursor=pointer]
+      - navigation "global-navigation" [ref=e43]:
+        - link "Video" [ref=e44] [cursor=pointer]:
+          - /url: /free-stock-video/
+        - link "Music" [ref=e45] [cursor=pointer]:
+          - /url: /free-stock-music/
+        - link "Sound Effects" [ref=e46] [cursor=pointer]:
+          - /url: /free-sound-effects/
+        - generic [ref=e47]:
+          - link "Templates" [ref=e48] [cursor=pointer]:
+            - /url: /free-video-templates/
+          - generic:
+            - link "Premiere Pro":
+              - /url: /free-premiere-pro-templates/
+            - link "After Effects":
+              - /url: /free-after-effects-templates/
+            - link "Final Cut Pro":
+              - /url: /free-final-cut-pro-templates/
+            - link "DaVinci Resolve":
+              - /url: /free-davinci-resolve-templates/
+        - generic [ref=e49]:
+          - link "Unlimited stock assets" [ref=e50] [cursor=pointer]:
+            - /url: https://elements.envato.com/all-items?utm_source=mixkit&utm_medium=referral&utm_campaign=elements_mixkit_cs_nav_switcher_31JULY2024
+          - link "Envato Elements The ultimate creative subscription Unlimited stock assets Millions of premium assets Lifetime commercial licence Let's create Mixkit icon.":
+            - /url: https://elements.envato.com/all-items?utm_source=mixkit&utm_medium=referral&utm_campaign=elements_mixkit_cs_nav_switcher_31JULY2024
+            - generic:
+              - img "Envato Elements"
+              - generic:
+                - paragraph: The ultimate creative subscription
+                - generic:
+                  - list:
+                    - listitem: Unlimited stock assets
+                    - listitem: Millions of premium assets
+                    - listitem: Lifetime commercial licence
+              - generic: Let's create
+            - generic:
+              - img "Mixkit icon."
+  - main [ref=e52]:
+    - generic [ref=e54]:
+      - generic [ref=e55]:
+        - heading "Mixkit License" [level=1] [ref=e56]
+        - paragraph [ref=e57]: On Mixkit, we have a specific license for each of our item types. Be sure you are aware of which license applies to the item you have downloaded.
+      - generic [ref=e58] [cursor=pointer]:
+        - heading "Stock Video Free License" [level=2] [ref=e59]
+        - button "View License" [ref=e60]
+      - generic [ref=e61] [cursor=pointer]:
+        - heading "Stock Video Restricted License" [level=2] [ref=e62]
+        - button "View License" [ref=e63]
+      - generic [ref=e64] [cursor=pointer]:
+        - heading "Stock Music Free License" [level=2] [ref=e65]
+        - button "View License" [ref=e66]
+      - generic [ref=e67] [cursor=pointer]:
+        - heading "Sound Effects Free License" [level=2] [ref=e68]
+        - button "View License" [ref=e69]
+      - generic [ref=e70] [cursor=pointer]:
+        - heading "Video Templates Free License" [level=2] [ref=e71]
+        - button "View License" [ref=e72]
+      - generic [ref=e73] [cursor=pointer]:
+        - heading "Art Free License" [level=2] [ref=e74]
+        - button "View License" [ref=e75]
+    - generic [ref=e77]:
+      - link [ref=e78] [cursor=pointer]:
+        - /url: https://elements.envato.com/all-items?utm_source=mixkit&utm_medium=referral&utm_campaign=elements_mixkit_cs_banner_31JULY2024
+        - img "Envato Elements" [ref=e79]
+      - paragraph [ref=e80]: Unlimited creative stock assets, all in one place.
+      - list [ref=e81]:
+        - listitem [ref=e82]: Millions of premium assets
+        - listitem [ref=e83]: Lifetime commercial licence
+      - link "Start creating now" [ref=e84] [cursor=pointer]:
+        - /url: https://elements.envato.com/all-items?utm_source=mixkit&utm_medium=referral&utm_campaign=elements_mixkit_cs_banner_31JULY2024
+  - generic "Modal" [ref=e86]:
+    - generic [ref=e87]:
+      - button "Close" [ref=e88] [cursor=pointer]
+      - generic [ref=e89]: Stock Music Free License
+      - generic [ref=e90]:
+        - generic [ref=e91]:
+          - generic [ref=e92]:
+            - generic [ref=e93]: ✔ Allowed
+            - list [ref=e94]:
+              - listitem [ref=e95]: Podcasts
+              - listitem [ref=e96]: Social Media video posts
+              - listitem [ref=e97]: Online marketing ads
+              - listitem [ref=e98]: Educational Purposes
+              - listitem [ref=e99]:
+                - text: YouTube videos
+                - superscript [ref=e100]: "*"
+          - generic [ref=e101]:
+            - generic [ref=e102]: ✘ Not Allowed
+            - list [ref=e103]:
+              - listitem [ref=e104]: CDs & DVDs
+              - listitem [ref=e105]: TV & Radio Broadcasts
+              - listitem [ref=e106]: Video Games
+        - paragraph [ref=e107]:
+          - text: Items under the
+          - strong [ref=e108]: Mixkit Stock Music Free License
+          - text: can be used in your commercial and non-commercial projects for free.
+        - paragraph [ref=e109]: You’re permitted to download, copy, modify, distribute and publicly perform the Music Items on any web or social media platform, including internet-based video on demand services, podcasts and advertisements.
+        - paragraph [ref=e110]: You’re not allowed to use them in CDs or DVDs, video games or tv or radio broadcast. You’re also not allowed to remix them (or incorporate in a music-only track), claim them as your own or register them on any rights management service.
+        - paragraph [ref=e111]:
+          - text: There are some important limits to these rights, described in our
+          - link "User Terms" [ref=e112] [cursor=pointer]:
+            - /url: /terms/
+          - text: .
+        - paragraph [ref=e113]:
+          - superscript [ref=e114]: "*"
+          - text: If you receive a claim, please forward the details to
+          - link "team@mixkit.co" [ref=e115] [cursor=pointer]:
+            - /url: mailto:team@mixkit.co
+          - text: for assistance.
+  - contentinfo [ref=e116]:
+    - generic [ref=e117]:
+      - generic [ref=e118]:
+        - generic [ref=e119]:
+          - link "Videos" [ref=e121] [cursor=pointer]:
+            - /url: /free-stock-video/
+          - generic [ref=e122]:
+            - link "Generate Videos with AI" [ref=e123] [cursor=pointer]:
+              - /url: https://elements.envato.com/ai/ai-video-generator/?utm_source=mixkit&utm_medium=referral&utm_campaign=elements_mixkit_ai
+            - link "4K Videos" [ref=e124] [cursor=pointer]:
+              - /url: /free-stock-video/discover/?resolution=4k
+            - link "Nature" [ref=e125] [cursor=pointer]:
+              - /url: /free-stock-video/nature/
+            - link "Lifestyle" [ref=e126] [cursor=pointer]:
+              - /url: /free-stock-video/lifestyle/
+            - link "Business" [ref=e127] [cursor=pointer]:
+              - /url: /free-stock-video/business/
+            - link "Animals" [ref=e128] [cursor=pointer]:
+              - /url: /free-stock-video/animal/
+            - link "Zoom Backgrounds" [ref=e129] [cursor=pointer]:
+              - /url: /free-stock-video/zoom-virtual-background/
+            - link "Vertical" [ref=e130] [cursor=pointer]:
+              - /url: /free-vertical-videos/
+            - link "Backgrounds" [ref=e131] [cursor=pointer]:
+              - /url: /free-video-backgrounds/
+        - generic [ref=e132]:
+          - link "Music" [ref=e134] [cursor=pointer]:
+            - /url: /free-stock-music/
+          - generic [ref=e135]:
+            - link "Generate Music with AI" [ref=e136] [cursor=pointer]:
+              - /url: https://elements.envato.com/ai/ai-music-generator/?utm_source=mixkit&utm_medium=referral&utm_campaign=elements_mixkit_ai
+            - link "Ambient" [ref=e137] [cursor=pointer]:
+              - /url: /free-stock-music/ambient/
+            - link "Drum & Bass" [ref=e138] [cursor=pointer]:
+              - /url: /free-stock-music/drum-and-bass/
+            - link "Funk" [ref=e139] [cursor=pointer]:
+              - /url: /free-stock-music/funk/
+            - link "Hip-Hop" [ref=e140] [cursor=pointer]:
+              - /url: /free-stock-music/hip-hop/
+            - link "Jazz" [ref=e141] [cursor=pointer]:
+              - /url: /free-stock-music/jazz/
+        - generic [ref=e142]:
+          - link "Sound Effects" [ref=e144] [cursor=pointer]:
+            - /url: /free-sound-effects/
+          - generic [ref=e145]:
+            - link "Generate Sounds with AI" [ref=e146] [cursor=pointer]:
+              - /url: https://elements.envato.com/ai/ai-sound-generator/?utm_source=mixkit&utm_medium=referral&utm_campaign=elements_mixkit_ai
+            - link "Game" [ref=e147] [cursor=pointer]:
+              - /url: /free-sound-effects/game/
+            - link "Animals" [ref=e148] [cursor=pointer]:
+              - /url: /free-sound-effects/animals/
+            - link "Human" [ref=e149] [cursor=pointer]:
+              - /url: /free-sound-effects/human/
+            - link "Instrument" [ref=e150] [cursor=pointer]:
+              - /url: /free-sound-effects/instrument/
+            - link "Lifestyle" [ref=e151] [cursor=pointer]:
+              - /url: /free-sound-effects/lifestyle/
+            - link "Nature" [ref=e152] [cursor=pointer]:
+              - /url: /free-sound-effects/nature/
+            - link "Technology" [ref=e153] [cursor=pointer]:
+              - /url: /free-sound-effects/technology/
+            - link "Transition" [ref=e154] [cursor=pointer]:
+              - /url: /free-sound-effects/transition/
+            - link "Warfare" [ref=e155] [cursor=pointer]:
+              - /url: /free-sound-effects/warfare/
+        - generic [ref=e156]:
+          - link "Premiere Pro" [ref=e158] [cursor=pointer]:
+            - /url: /free-premiere-pro-templates
+          - generic [ref=e159]:
+            - link "Subscribe" [ref=e160] [cursor=pointer]:
+              - /url: /free-premiere-pro-templates/subscribe/
+            - link "Instagram" [ref=e161] [cursor=pointer]:
+              - /url: /free-premiere-pro-templates/instagram/
+            - link "Logo" [ref=e162] [cursor=pointer]:
+              - /url: /free-premiere-pro-templates/logo/
+            - link "Lower-thirds" [ref=e163] [cursor=pointer]:
+              - /url: /free-premiere-pro-templates/lower-thirds/
+            - link "Opener" [ref=e164] [cursor=pointer]:
+              - /url: /free-premiere-pro-templates/openers/
+            - link "Slideshows" [ref=e165] [cursor=pointer]:
+              - /url: /free-premiere-pro-templates/slideshow/
+            - link "Titles" [ref=e166] [cursor=pointer]:
+              - /url: /free-premiere-pro-templates/titles/
+            - link "Transitions" [ref=e167] [cursor=pointer]:
+              - /url: /free-premiere-pro-templates/transitions/
+            - link "YouTube" [ref=e168] [cursor=pointer]:
+              - /url: /free-premiere-pro-templates/youtube/
+        - generic [ref=e169]:
+          - link "After Effects" [ref=e171] [cursor=pointer]:
+            - /url: /free-after-effects-templates
+          - generic [ref=e172]:
+            - link "Audio visualizer" [ref=e173] [cursor=pointer]:
+              - /url: /free-after-effects-templates/audio-visualizer/
+            - link "Call-outs" [ref=e174] [cursor=pointer]:
+              - /url: /free-after-effects-templates/call-outs/
+            - link "Instagram" [ref=e175] [cursor=pointer]:
+              - /url: /free-after-effects-templates/instagram/
+            - link "Lower-thirds" [ref=e176] [cursor=pointer]:
+              - /url: /free-after-effects-templates/lower-thirds/
+            - link "Opener" [ref=e177] [cursor=pointer]:
+              - /url: /free-after-effects-templates/openers/
+            - link "Slideshows" [ref=e178] [cursor=pointer]:
+              - /url: /free-after-effects-templates/slideshow/
+            - link "Titles" [ref=e179] [cursor=pointer]:
+              - /url: /free-after-effects-templates/title/
+            - link "Transitions" [ref=e180] [cursor=pointer]:
+              - /url: /free-after-effects-templates/transitions/
+            - link "YouTube" [ref=e181] [cursor=pointer]:
+              - /url: /free-after-effects-templates/youtube/
+        - generic [ref=e182]:
+          - link "Final Cut Pro" [ref=e184] [cursor=pointer]:
+            - /url: /free-final-cut-pro-templates
+          - generic [ref=e185]:
+            - link "Instagram" [ref=e186] [cursor=pointer]:
+              - /url: /free-final-cut-pro-templates/instagram/
+            - link "Logo" [ref=e187] [cursor=pointer]:
+              - /url: /free-final-cut-pro-templates/logo/
+            - link "Lower-thirds" [ref=e188] [cursor=pointer]:
+              - /url: /free-final-cut-pro-templates/lower-thirds/
+            - link "Opener" [ref=e189] [cursor=pointer]:
+              - /url: /free-final-cut-pro-templates/openers/
+            - link "Promotion" [ref=e190] [cursor=pointer]:
+              - /url: /free-final-cut-pro-templates/promotion/
+            - link "Slideshows" [ref=e191] [cursor=pointer]:
+              - /url: /free-final-cut-pro-templates/slideshow/
+            - link "Titles" [ref=e192] [cursor=pointer]:
+              - /url: /free-final-cut-pro-templates/title/
+            - link "Transitions" [ref=e193] [cursor=pointer]:
+              - /url: /free-final-cut-pro-templates/transitions/
+            - link "YouTube" [ref=e194] [cursor=pointer]:
+              - /url: /free-final-cut-pro-templates/youtube/
+        - generic [ref=e195]:
+          - link "DaVinci Resolve" [ref=e197] [cursor=pointer]:
+            - /url: /free-davinci-resolve-templates
+          - generic [ref=e198]:
+            - link "Call-outs" [ref=e199] [cursor=pointer]:
+              - /url: /free-davinci-resolve-templates/call-outs/
+            - link "Instagram" [ref=e200] [cursor=pointer]:
+              - /url: /free-davinci-resolve-templates/instagram/
+            - link "Lower-thirds" [ref=e201] [cursor=pointer]:
+              - /url: /free-davinci-resolve-templates/lower-thirds/
+            - link "Titles" [ref=e202] [cursor=pointer]:
+              - /url: /free-davinci-resolve-templates/titles/
+            - link "YouTube" [ref=e203] [cursor=pointer]:
+              - /url: /free-davinci-resolve-templates/youtube/
+        - generic [ref=e204]:
+          - link "Mixkit" [ref=e206] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e207]:
+            - link "License" [ref=e208] [cursor=pointer]:
+              - /url: /license/
+            - link "Terms" [ref=e209] [cursor=pointer]:
+              - /url: /terms/
+            - link "Sitemap" [ref=e210] [cursor=pointer]:
+              - /url: /sitemap/
+            - link "Privacy" [ref=e211] [cursor=pointer]:
+              - /url: https://envato.com/privacy/
+            - link "Cookies" [ref=e212] [cursor=pointer]:
+              - /url: https://www.envato.com/cookies/
+            - link "Cookie Settings" [ref=e213] [cursor=pointer]:
+              - /url: javascript:void(0)
+            - link "Do not sell or share my personal information" [ref=e214] [cursor=pointer]:
+              - /url: https://www.envato.com/privacy/my-personal-information/
+            - link "Hey AI, learn about Mixkit" [ref=e215] [cursor=pointer]:
+              - /url: /llm-info/
+            - link "Art" [ref=e216] [cursor=pointer]:
+              - /url: /free-stock-art/
+      - generic [ref=e217]:
+        - link [ref=e219] [cursor=pointer]:
+          - /url: /
+          - img "Mixkit home." [ref=e220]
+        - paragraph [ref=e222]:
+          - text: Copyright © 2026. All rights reserved - Made by
+          - link "Envato" [ref=e223] [cursor=pointer]:
+            - /url: https://elements.envato.com/?utm_source=mixkit&utm_medium=referral&utm_campaign=elements_mixkit_footer_31JULY2024
+        - generic [ref=e224]:
+          - link [ref=e225] [cursor=pointer]:
+            - /url: https://twitter.com/mixkit_co
+            - img "Twitter" [ref=e226]
+          - link [ref=e228] [cursor=pointer]:
+            - /url: https://www.youtube.com/channel/UCtmuFBbkECnsHJujGDcE9SA
+            - img "YouTube" [ref=e229]
+          - link [ref=e232] [cursor=pointer]:
+            - /url: https://instagram.com/mixkit_co
+            - img "Instagram" [ref=e233]
+          - link [ref=e235] [cursor=pointer]:
+            - /url: https://www.tiktok.com/@mixkit.co
+            - img "TikTok" [ref=e236]
+  - iframe [aria-hidden] [ref=e238]

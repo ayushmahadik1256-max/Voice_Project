@@ -1,0 +1,44 @@
+- generic [ref=f7e3]:
+  - link "Back to workspace" [ref=f7e4] [cursor=pointer]:
+    - /url: /
+  - generic [ref=f7e7]: Loading…
+  - contentinfo [ref=f7e12]:
+    - generic [ref=f7e13]:
+      - generic [ref=f7e14]:
+        - generic [ref=f7e15]: Shikayat Suno
+        - paragraph [ref=f7e19]: Every voice counts. Built for ward officers and residents who want a city that listens — in the language they speak at home.
+        - generic [ref=f7e20]:
+          - generic [ref=f7e21]: 10 pilot wards
+          - generic [ref=f7e25]: Hindi · Marathi · Hinglish
+      - generic [ref=f7e29]:
+        - paragraph [ref=f7e30]: For residents
+        - generic [ref=f7e31]:
+          - link "Home" [ref=f7e32] [cursor=pointer]:
+            - /url: /
+          - link "Report" [ref=f7e33] [cursor=pointer]:
+            - /url: /report
+          - link "Track" [ref=f7e34] [cursor=pointer]:
+            - /url: /track
+          - link "My complaints" [ref=f7e35] [cursor=pointer]:
+            - /url: /complaints
+      - generic [ref=f7e36]:
+        - paragraph [ref=f7e37]: Understand
+        - generic [ref=f7e38]:
+          - link "How it works" [ref=f7e39] [cursor=pointer]:
+            - /url: /how-it-works
+          - link "About" [ref=f7e40] [cursor=pointer]:
+            - /url: /about
+          - link "Ward dashboard" [ref=f7e41] [cursor=pointer]:
+            - /url: /dashboard/public
+      - generic [ref=f7e42]:
+        - paragraph [ref=f7e43]: For the ward
+        - generic [ref=f7e44]:
+          - link "Officer" [ref=f7e45] [cursor=pointer]:
+            - /url: /dashboard/officer
+          - link "Admin" [ref=f7e46] [cursor=pointer]:
+            - /url: /admin
+          - link "Emergency guidance" [ref=f7e47] [cursor=pointer]:
+            - /url: /report
+    - generic [ref=f7e48]:
+      - generic [ref=f7e49]: © 2026 Shikayat Suno · A civic-tech pilot
+      - generic [ref=f7e50]: Demo data shown until DATABASE_URL is connected.

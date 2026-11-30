@@ -1,0 +1,89 @@
+# Shikayat Suno — Bolo. Shikayat Suno.
+
+A voice-first civic complaint tracker for Indian municipal wards. Residents speak in Hindi, Marathi or Hinglish; the system extracts category, location and urgency, creates a ticket such as `SS-2026-00482`, routes it to the right department and escalates overdue tickets to the ward officer.
+
+## Quick start
+
+```bash
+npm install
+npm run dev
+```
+
+- Web: http://localhost:5173
+- API: http://localhost:4000/api/health
+
+The app defaults to **mock data** stored in `localStorage`, so every page works without a database.
+
+## Connect Neon PostgreSQL
+
+```bash
+cp .env.example .env
+# set DATABASE_URL to your Neon pooled connection string
+npm run prisma:generate
+npm run prisma:migrate -- --name init
+npm run db:seed
+```
+
+Then set `VITE_DATA_MODE=live` in `.env` and restart `npm run dev`. Vite proxies `/api` to the Express server.
+
+```bash
+npm run typecheck      # TypeScript check (web + API)
+npm run build          # production web bundle in dist/
+npm start              # API only, tsx runtime
+npm run escalate       # run the overdue-escalation job once
+```
+
+## What is included
+
+| Area | Pages / files |
+| --- | --- |
+| SaaS console | `src/components/shell/AppShell.tsx` — dark sidebar, topbar search (`/` shortcut), language toggle, mobile drawer. `/` opens the Overview dashboard. |
+| Shared UI | `src/components/ui.tsx` — page headers, KPI cards, segmented filters, tables, status badges, meters, detail drawer. Tokens in `src/index.css` + `tailwind.config.js`. |
+| Resident flows | `/report`, `/confirmation/:id`, `/track`, `/complaints` — compact forms, filterable tables and ticket detail panels |
+| Operations | `/dashboard/officer`, `/dashboard/public`, `/admin` — queue with update panel, analytics charts, reference-data tables |
+| Editorial | `/how-it-works`, `/about` — documentation-style pages inside the console |
+| Original story | `/story` — the earlier cinematic landing (`src/sections/`, Aarav, R3F scene), kept intact and reachable from the sidebar |
+| API | `server/src/` — Express routers, Prisma helper, routing/geo/ID/escalation logic |
+| Schema + seed | `server/prisma/schema.prisma`, `server/prisma/seed.ts` — 10 wards, 6 departments, 30 complaints |
+
+### API
+
+| Method | Route | Purpose |
+| --- | --- | --- |
+| POST | `/api/complaints` | Duplicate check (~100 m, same category), generated ID, department routing |
+| GET | `/api/complaints/:id` | Status, updates, department and ward |
+| GET | `/api/complaints?status=&wardId=&q=&phone=` | Filtered list |
+| POST | `/api/complaints/:id/updates` | Officer status update + note |
+| POST | `/api/complaints/:id/escalate` | Manual escalation |
+| POST | `/api/voice/parse` | Extract category, location, urgency from text |
+| GET | `/api/voice/guidance` | Fire / gas emergency numbers |
+| GET | `/api/reference` | Wards, departments, routing keywords |
+| GET | `/api/stats` | Open / resolved / overdue counts |
+
+Overdue escalation runs every 5 minutes in-process and is also available as a one-shot script (`npm run escalate`) for a cron job.
+
+## Character and 3D assets
+
+No image-generation credentials were available, and the uploaded Aarav image was not present in the workspace. `src/components/Aarav.tsx` is a detailed vector stand-in drawn to the brief, in five poses (`jump`, `point`, `speak`, `ticket`, `celebrate`) with parallax, float and soft contact shadow.
+
+Drop-in slots are documented in `public/aarav/README.md` and `public/models/README.md`. The R3F scene is lazy-loaded, reduces particle counts on small screens and respects `prefers-reduced-motion`.
+
+The product uses a warm ember theme: deep orange shell, cream canvas, amber accents. Typography uses Google Fonts: **Space Grotesk** for display headings, **DM Sans** for UI/body, and **Noto Sans Devanagari** for Hindi and Marathi, with Material Symbols available through the same font link in `index.html`.
+
+## Motion and accessibility
+
+- GSAP + ScrollTrigger drives pinned storytelling and the horizontal officer timeline; Lenis provides smooth scroll; Framer Motion handles page wipes, mask reveals and stagger.
+- Every movement is disabled or reduced under `prefers-reduced-motion`; opacity and colour state changes remain.
+- Tap targets are at least 44–52 px, body text is high contrast, and EN / हिं / मरा toggles persist across pages.
+- Voice input uses the Web Speech API with `hi-IN`, `mr-IN` and `en-IN`; replies use speech synthesis. Browsers without recognition get a typed fallback.
+
+## Data honesty
+
+All numbers on the landing page, dashboards and tables are seeded demo data, clearly labelled. No real complaint figures, names or outcomes are invented. The emergency screen redirects to real Indian emergency numbers before any ticket is created.
+
+## Suggested next steps
+
+1. Add real Aarav PNG poses or a GLB and switch `Aarav.tsx` to the asset component.
+2. Add authentication (phone OTP) before exposing the officer/admin routes.
+3. Replace schematic ward grid with real ward geojson and coordinate-based duplicate checks.
+4. Move escalation to a dedicated cron with idempotency logging.

@@ -1,0 +1,12 @@
+- generic [ref=f10e4]:
+  - banner [ref=f10e5]:
+    - button "Open menu" [ref=f10e6] [cursor=pointer]
+    - generic [ref=f10e8]: Overview
+    - generic [ref=f10e10]:
+      - link "Search tickets" [ref=f10e11] [cursor=pointer]:
+        - /url: /track
+      - link "Open officer queue" [ref=f10e19] [cursor=pointer]:
+        - /url: /dashboard/officer
+      - generic "Demo account" [ref=f10e24]: AM
+  - main [ref=f10e25]:
+    - generic [ref=f10e26]: Loading…

@@ -1,0 +1,69 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - navigation "Main navigation" [ref=e5]:
+      - link "Shikayat Suno home" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e9]: Shikayat Suno
+      - generic [ref=e10]:
+        - link "होम" [ref=e11] [cursor=pointer]:
+          - /url: /
+        - link "कैसे काम करता है" [ref=e12] [cursor=pointer]:
+          - /url: /how-it-works
+        - link "शिकायत करें" [ref=e13] [cursor=pointer]:
+          - /url: /report
+        - link "ट्रैक करें" [ref=e14] [cursor=pointer]:
+          - /url: /track
+        - link "मेरी शिकायतें" [ref=e15] [cursor=pointer]:
+          - /url: /complaints
+        - button "More ▾" [ref=e17] [cursor=pointer]
+      - generic [ref=e18]:
+        - group "भाषा" [ref=e20]:
+          - button "EN" [ref=e21] [cursor=pointer]
+          - button "हिं" [pressed] [ref=e22] [cursor=pointer]
+          - button "मरा" [ref=e23] [cursor=pointer]
+        - link "🚀 शिकायत करें" [ref=e24] [cursor=pointer]:
+          - /url: /report
+          - text: 🚀
+          - generic [ref=e25]: शिकायत करें
+  - main [ref=e26]:
+    - generic [ref=e27]: Loading…
+  - contentinfo [ref=e31]:
+    - generic [ref=e32]:
+      - generic [ref=e33]:
+        - generic [ref=e34]: Shikayat Suno
+        - paragraph [ref=e38]: Every voice counts. Built for ward officers and residents who want a city that listens — in the language they speak at home.
+        - generic [ref=e39]:
+          - generic [ref=e40]: 10 pilot wards
+          - generic [ref=e44]: Hindi · Marathi · Hinglish
+      - generic [ref=e48]:
+        - paragraph [ref=e49]: For residents
+        - generic [ref=e50]:
+          - link "होम" [ref=e51] [cursor=pointer]:
+            - /url: /
+          - link "शिकायत करें" [ref=e52] [cursor=pointer]:
+            - /url: /report
+          - link "ट्रैक करें" [ref=e53] [cursor=pointer]:
+            - /url: /track
+          - link "मेरी शिकायतें" [ref=e54] [cursor=pointer]:
+            - /url: /complaints
+      - generic [ref=e55]:
+        - paragraph [ref=e56]: Understand
+        - generic [ref=e57]:
+          - link "कैसे काम करता है" [ref=e58] [cursor=pointer]:
+            - /url: /how-it-works
+          - link "हमारे बारे में" [ref=e59] [cursor=pointer]:
+            - /url: /about
+          - link "वार्ड डैशबोर्ड" [ref=e60] [cursor=pointer]:
+            - /url: /dashboard/public
+      - generic [ref=e61]:
+        - paragraph [ref=e62]: For the ward
+        - generic [ref=e63]:
+          - link "अधिकारी" [ref=e64] [cursor=pointer]:
+            - /url: /dashboard/officer
+          - link "एडमिन" [ref=e65] [cursor=pointer]:
+            - /url: /admin
+          - link "Emergency guidance" [ref=e66] [cursor=pointer]:
+            - /url: /report
+    - generic [ref=e67]:
+      - generic [ref=e68]: © 2026 Shikayat Suno · A civic-tech pilot
+      - generic [ref=e69]: Demo data shown until DATABASE_URL is connected.

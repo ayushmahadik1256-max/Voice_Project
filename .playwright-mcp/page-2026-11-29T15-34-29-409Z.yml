@@ -1,0 +1,65 @@
+- generic [ref=f3e3]:
+  - complementary [ref=f3e4]:
+    - link "Shikayat Suno overview" [ref=f3e6] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f3e9]:
+        - generic [ref=f3e10]: Shikayat Suno
+        - generic [ref=f3e11]: Civic operations
+    - navigation "Main navigation" [ref=f3e12]:
+      - generic [ref=f3e13]:
+        - paragraph [ref=f3e14]: Workspace
+        - generic [ref=f3e15]:
+          - link "Overview" [ref=f3e16] [cursor=pointer]:
+            - /url: /
+          - link "New complaint" [ref=f3e23] [cursor=pointer]:
+            - /url: /report
+          - link "Track a ticket" [ref=f3e29] [cursor=pointer]:
+            - /url: /track
+          - link "All complaints" [ref=f3e38] [cursor=pointer]:
+            - /url: /complaints
+      - generic [ref=f3e41]:
+        - paragraph [ref=f3e42]: Operations
+        - generic [ref=f3e43]:
+          - link "Officer queue" [ref=f3e44] [cursor=pointer]:
+            - /url: /dashboard/officer
+          - link "Ward analytics" [ref=f3e50] [cursor=pointer]:
+            - /url: /dashboard/public
+          - link "Administration" [ref=f3e54] [cursor=pointer]:
+            - /url: /admin
+      - generic [ref=f3e59]:
+        - paragraph [ref=f3e60]: Learn
+        - generic [ref=f3e61]:
+          - link "How it works" [ref=f3e62] [cursor=pointer]:
+            - /url: /how-it-works
+          - link "About" [ref=f3e66] [cursor=pointer]:
+            - /url: /about
+          - link "Original story" [ref=f3e70] [cursor=pointer]:
+            - /url: /story
+    - generic [ref=f3e75]:
+      - generic [ref=f3e76]:
+        - paragraph [ref=f3e77]: Demo workspace
+        - paragraph [ref=f3e78]: Ward 04 · Bandra EastSeeded data, no live tickets
+      - generic [ref=f3e79]:
+        - generic [ref=f3e80]: AM
+        - generic [ref=f3e81]:
+          - generic [ref=f3e82]: Aarav Mehta
+          - generic [ref=f3e83]: Resident · Demo
+  - generic [ref=f3e84]:
+    - banner [ref=f3e85]:
+      - generic [ref=f3e86]:
+        - generic [ref=f3e87]: Workspace
+        - generic [ref=f3e90]: New complaint
+      - generic [ref=f3e91]:
+        - search [ref=f3e92]:
+          - textbox "Search tickets" [ref=f3e93]:
+            - /placeholder: Search ticket or phone
+          - generic: /
+        - group "Language" [ref=f3e95]:
+          - button "EN" [pressed] [ref=f3e96] [cursor=pointer]
+          - button "हिं" [ref=f3e97] [cursor=pointer]
+          - button "मरा" [ref=f3e98] [cursor=pointer]
+        - link "Open officer queue" [ref=f3e99] [cursor=pointer]:
+          - /url: /dashboard/officer
+        - generic "Demo account" [ref=f3e104]: AM
+    - main [ref=f3e105]:
+      - generic [ref=f3e106]: Loading…

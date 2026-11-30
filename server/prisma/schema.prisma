@@ -1,0 +1,106 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  RESIDENT
+  OFFICER
+  ADMIN
+}
+
+enum Status {
+  OPEN
+  ASSIGNED
+  IN_PROGRESS
+  ESCALATED
+  RESOLVED
+}
+
+enum Urgency {
+  LOW
+  MEDIUM
+  HIGH
+  EMERGENCY
+}
+
+model Department {
+  id           String        @id @default(cuid())
+  name         String        @unique
+  code         String        @unique
+  icon         String?
+  complaints   Complaint[]
+  routingRules RoutingRule[]
+}
+
+model Ward {
+  id         String     @id @default(cuid())
+  name       String     @unique
+  number     Int        @unique
+  users      User[]
+  complaints Complaint[]
+}
+
+model User {
+  id         String           @id @default(cuid())
+  name       String
+  phone      String           @unique
+  role       Role             @default(RESIDENT)
+  wardId     String?
+  ward       Ward?            @relation(fields: [wardId], references: [id])
+  complaints Complaint[]
+  createdAt  DateTime         @default(now())
+}
+
+model Complaint {
+  id           String           @id
+  category     String
+  description  String
+  location     String
+  latitude     Float?
+  longitude    Float?
+  urgency      Urgency
+  status       Status           @default(OPEN)
+  departmentId String
+  department   Department       @relation(fields: [departmentId], references: [id])
+  wardId       String
+  ward         Ward             @relation(fields: [wardId], references: [id])
+  userId       String?
+  user         User?            @relation(fields: [userId], references: [id])
+  dueAt        DateTime?
+  escalatedAt  DateTime?
+  createdAt    DateTime         @default(now())
+  updatedAt    DateTime         @updatedAt
+  updates      ComplaintUpdate[]
+
+  @@index([status, dueAt])
+  @@index([category, createdAt])
+  @@index([wardId, status])
+}
+
+model ComplaintUpdate {
+  id           String    @id @default(cuid())
+  complaintId  String
+  complaint    Complaint @relation(fields: [complaintId], references: [id], onDelete: Cascade)
+  status       Status
+  note         String
+  actor        String
+  createdAt    DateTime  @default(now())
+}
+
+model RoutingRule {
+  id           String     @id @default(cuid())
+  category     String     @unique
+  keywords     String[]
+  departmentId String
+  department   Department @relation(fields: [departmentId], references: [id])
+}
+
+model TicketCounter {
+  year  Int @id
+  value Int @default(0)
+}

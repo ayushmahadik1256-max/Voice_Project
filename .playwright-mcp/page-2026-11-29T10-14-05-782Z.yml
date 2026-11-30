@@ -1,0 +1,92 @@
+- generic [ref=f1e3]:
+  - banner [ref=f1e4]:
+    - navigation "Main navigation" [ref=f1e5]:
+      - link "Shikayat Suno home" [ref=f1e6] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f1e9]: Shikayat Suno
+      - generic [ref=f1e10]:
+        - link "होम" [ref=f1e11] [cursor=pointer]:
+          - /url: /
+        - link "कैसे काम करता है" [ref=f1e12] [cursor=pointer]:
+          - /url: /how-it-works
+        - link "शिकायत करें" [ref=f1e13] [cursor=pointer]:
+          - /url: /report
+        - link "ट्रैक करें" [ref=f1e14] [cursor=pointer]:
+          - /url: /track
+        - link "मेरी शिकायतें" [ref=f1e15] [cursor=pointer]:
+          - /url: /complaints
+        - button "More ▾" [ref=f1e17] [cursor=pointer]
+      - generic [ref=f1e18]:
+        - group "भाषा" [ref=f1e20]:
+          - button "EN" [ref=f1e21] [cursor=pointer]
+          - button "हिं" [pressed] [ref=f1e22] [cursor=pointer]
+          - button "मरा" [ref=f1e23] [cursor=pointer]
+        - link "🚀 शिकायत करें" [ref=f1e24] [cursor=pointer]:
+          - /url: /report
+          - text: 🚀
+          - generic [ref=f1e25]: शिकायत करें
+  - main [ref=f1e26]:
+    - generic [ref=f1e74]:
+      - generic [ref=f1e75]:
+        - button "वापस" [ref=f1e76] [cursor=pointer]
+        - generic [ref=f1e209]: Step 4 · Ready to send
+        - heading "Looks right?" [level=1] [ref=f1e210]
+        - generic [ref=f1e211]:
+          - generic [ref=f1e212]:
+            - generic [ref=f1e213]: What
+            - generic [ref=f1e214]: Streetlight
+          - generic [ref=f1e215]:
+            - generic [ref=f1e216]: Where
+            - generic [ref=f1e217]: Main Road, Ward 4
+          - generic [ref=f1e218]:
+            - generic [ref=f1e219]: Urgency
+            - generic [ref=f1e220]: MEDIUM
+          - generic [ref=f1e221]:
+            - generic [ref=f1e222]: Your words
+            - generic [ref=f1e223]: Main road pe streetlight kharab hai
+        - generic [ref=f1e224]:
+          - button "Create ticket" [ref=f1e225] [cursor=pointer]
+          - button "Edit location" [ref=f1e228] [cursor=pointer]
+      - complementary [ref=f1e147]:
+        - img "Aarav, a young resident reporting a civic problem" [ref=f1e150]
+        - generic [ref=f1e189]: आवाज़-पहली नागरिक शिकायत
+  - contentinfo [ref=f1e31]:
+    - generic [ref=f1e32]:
+      - generic [ref=f1e33]:
+        - generic [ref=f1e34]: Shikayat Suno
+        - paragraph [ref=f1e38]: Every voice counts. Built for ward officers and residents who want a city that listens — in the language they speak at home.
+        - generic [ref=f1e39]:
+          - generic [ref=f1e40]: 10 pilot wards
+          - generic [ref=f1e44]: Hindi · Marathi · Hinglish
+      - generic [ref=f1e48]:
+        - paragraph [ref=f1e49]: For residents
+        - generic [ref=f1e50]:
+          - link "होम" [ref=f1e51] [cursor=pointer]:
+            - /url: /
+          - link "शिकायत करें" [ref=f1e52] [cursor=pointer]:
+            - /url: /report
+          - link "ट्रैक करें" [ref=f1e53] [cursor=pointer]:
+            - /url: /track
+          - link "मेरी शिकायतें" [ref=f1e54] [cursor=pointer]:
+            - /url: /complaints
+      - generic [ref=f1e55]:
+        - paragraph [ref=f1e56]: Understand
+        - generic [ref=f1e57]:
+          - link "कैसे काम करता है" [ref=f1e58] [cursor=pointer]:
+            - /url: /how-it-works
+          - link "हमारे बारे में" [ref=f1e59] [cursor=pointer]:
+            - /url: /about
+          - link "वार्ड डैशबोर्ड" [ref=f1e60] [cursor=pointer]:
+            - /url: /dashboard/public
+      - generic [ref=f1e61]:
+        - paragraph [ref=f1e62]: For the ward
+        - generic [ref=f1e63]:
+          - link "अधिकारी" [ref=f1e64] [cursor=pointer]:
+            - /url: /dashboard/officer
+          - link "एडमिन" [ref=f1e65] [cursor=pointer]:
+            - /url: /admin
+          - link "Emergency guidance" [ref=f1e66] [cursor=pointer]:
+            - /url: /report
+    - generic [ref=f1e67]:
+      - generic [ref=f1e68]: © 2026 Shikayat Suno · A civic-tech pilot
+      - generic [ref=f1e69]: Demo data shown until DATABASE_URL is connected.

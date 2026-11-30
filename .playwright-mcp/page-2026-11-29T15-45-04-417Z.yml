@@ -1,0 +1,65 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - link "Shikayat Suno overview" [ref=e6] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e9]:
+        - generic [ref=e10]: Shikayat Suno
+        - generic [ref=e11]: Civic operations
+    - navigation "Main navigation" [ref=e12]:
+      - generic [ref=e13]:
+        - paragraph [ref=e14]: Workspace
+        - generic [ref=e15]:
+          - link "Overview" [ref=e16] [cursor=pointer]:
+            - /url: /
+          - link "New complaint" [ref=e24] [cursor=pointer]:
+            - /url: /report
+          - link "Track a ticket" [ref=e29] [cursor=pointer]:
+            - /url: /track
+          - link "All complaints" [ref=e38] [cursor=pointer]:
+            - /url: /complaints
+      - generic [ref=e41]:
+        - paragraph [ref=e42]: Operations
+        - generic [ref=e43]:
+          - link "Officer queue" [ref=e44] [cursor=pointer]:
+            - /url: /dashboard/officer
+          - link "Ward analytics" [ref=e50] [cursor=pointer]:
+            - /url: /dashboard/public
+          - link "Administration" [ref=e54] [cursor=pointer]:
+            - /url: /admin
+      - generic [ref=e59]:
+        - paragraph [ref=e60]: Learn
+        - generic [ref=e61]:
+          - link "How it works" [ref=e62] [cursor=pointer]:
+            - /url: /how-it-works
+          - link "About" [ref=e66] [cursor=pointer]:
+            - /url: /about
+          - link "Original story" [ref=e70] [cursor=pointer]:
+            - /url: /story
+    - generic [ref=e75]:
+      - generic [ref=e76]:
+        - paragraph [ref=e77]: Demo workspace
+        - paragraph [ref=e78]: Ward 04 · Bandra EastSeeded data, no live tickets
+      - generic [ref=e79]:
+        - generic [ref=e80]: AM
+        - generic [ref=e81]:
+          - generic [ref=e82]: Aarav Mehta
+          - generic [ref=e83]: Resident · Demo
+  - generic [ref=e84]:
+    - banner [ref=e85]:
+      - generic [ref=e86]:
+        - generic [ref=e87]: Workspace
+        - generic [ref=e90]: Overview
+      - generic [ref=e91]:
+        - search [ref=e92]:
+          - textbox "Search tickets" [ref=e93]:
+            - /placeholder: Search ticket or phone
+          - generic: /
+        - group "Language" [ref=e95]:
+          - button "EN" [pressed] [ref=e96] [cursor=pointer]
+          - button "हिं" [ref=e97] [cursor=pointer]
+          - button "मरा" [ref=e98] [cursor=pointer]
+        - link "Open officer queue" [ref=e99] [cursor=pointer]:
+          - /url: /dashboard/officer
+        - generic "Demo account" [ref=e104]: AM
+    - main [ref=e105]:
+      - generic [ref=e106]: Loading…
